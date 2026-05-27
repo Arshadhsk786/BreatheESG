@@ -1,0 +1,7 @@
+PlantCode,Material,Menge,Einheit,Date
+PL001,Diesel,500,Liters,2023-10-01
+PL001,Diesel,-50,Liters,2023-10-02
+PL002,Petrol,120,Gallons,2023-10-01
+PL002,Petrol,0,Liters,2023-10-02
+PL003,HeavyFuel,10,m3,2023-10-03
+PL003,HeavyFuel,invalid,Liters,2023-10-03

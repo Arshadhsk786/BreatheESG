@@ -1,0 +1,28 @@
+[
+  {
+    "flight_id": "FL-001",
+    "distance": 800,
+    "unit": "km",
+    "origin_airport": "LHR",
+    "dest_airport": "CDG"
+  },
+  {
+    "flight_id": "FL-002",
+    "distance": 3000,
+    "unit": "miles",
+    "origin_airport": "JFK",
+    "dest_airport": "LHR"
+  },
+  {
+    "flight_id": "FL-003",
+    "distance": 500,
+    "unit": "km"
+  },
+  {
+    "flight_id": "FL-004",
+    "distance": 0,
+    "unit": "km",
+    "origin_airport": "SYD",
+    "dest_airport": "MEL"
+  }
+]
